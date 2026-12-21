@@ -1,5 +1,5 @@
 ---
-name: elip-jobs
+name: jobs
 description: Search matched jobs & internships, inspect roles, and save or pass.
 ---
 

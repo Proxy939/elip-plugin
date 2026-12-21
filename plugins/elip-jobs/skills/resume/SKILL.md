@@ -1,5 +1,5 @@
 ---
-name: elip-resume
+name: resume
 description: Review, tailor, edit, upload, or export your Elip resumes as PDF.
 ---
 

@@ -1,13 +1,21 @@
 {
   "name": "elip",
-  "description": "Official Elip AI plugin — role-aware MCP workflows and slash commands for job seekers and hiring teams",
-  "owner": { "name": "Elip" },
+  "description": "Official Elip plugins \u2014 Elip for Jobs (job seekers) and Elip for Hiring (hiring teams)",
+  "owner": {
+    "name": "Elip"
+  },
   "plugins": [
     {
-      "name": "elip",
-      "source": "./",
-      "version": "0.3.0",
-      "description": "Elip AI career and hiring operating layer — job search, resume tailoring, hiring pipelines, and shared email threads via MCP"
+      "name": "elip-jobs",
+      "source": "./plugins/elip-jobs",
+      "version": "0.1.0",
+      "description": "Elip for Jobs \u2014 job search, resume tailoring and applications for job seekers"
+    },
+    {
+      "name": "elip-hiring",
+      "source": "./plugins/elip-hiring",
+      "version": "0.1.0",
+      "description": "Elip for Hiring \u2014 roles, candidate pipelines and intros for hiring teams"
     }
   ]
 }

@@ -1,5 +1,5 @@
 ---
-name: elip-hiring
+name: roles
 description: Manage hiring roles, edit briefs, run searches, and configure digest delivery.
 ---
 

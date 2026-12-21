@@ -1,5 +1,5 @@
 ---
-name: elip-applications
+name: applications
 description: Track applications, log interviews, update stages, or withdraw.
 ---
 

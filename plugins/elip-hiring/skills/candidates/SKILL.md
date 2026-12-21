@@ -1,5 +1,5 @@
 ---
-name: elip-candidates
+name: candidates
 description: Review candidates, move pipeline stages, save notes, schedule rounds, and send intros.
 ---
 

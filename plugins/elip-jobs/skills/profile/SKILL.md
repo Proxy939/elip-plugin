@@ -1,5 +1,5 @@
 ---
-name: elip-profile
+name: profile
 description: View or update your Elip profile, search preferences, and account setup.
 ---
 
