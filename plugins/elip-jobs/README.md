@@ -54,7 +54,7 @@ The first Elip for Jobs tool call opens sign-in in your browser. If it does not,
 ## Permissions & Safety
 
 - **Acts strictly as you:** OAuth grants only what your signed-in Elip account can already access. Tools are role-gated.
-- **Confirmation on irreversible actions:** destructive or external actions (deleting, sharing links, sending intros, withdrawing) run on dedicated tools with required idempotency keys, so Claude asks before running them.
+- **Confirmation on irreversible actions:** withdrawing, deleting an application or resume, and submitting an application run on dedicated tools with required idempotency keys, so Claude asks before running them.
 - **Private media stays private:** raw call recordings, transcripts, playback links, and personal contact fields outside authorized views are never exposed.
 
 [Other connector: Elip for Hiring](../elip-hiring/README.md) · [MIT](./LICENSE)
