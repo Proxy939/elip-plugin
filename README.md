@@ -1,6 +1,6 @@
 # Elip plugins
 
-The official [Elip](https://tryelip.ai) plugins for Claude Code and Cursor, plus the connector links for VS Code, Claude.ai, Claude Desktop and ChatGPT. This one repo holds both of Elip's connectors. Pick the one that matches your Elip account: an account of the other kind is refused at sign-in, with a link to the right one.
+The official [Elip](https://tryelip.ai) plugins for Claude Code and Cursor, plus the connector links for VS Code, Claude.ai, Claude Desktop, ChatGPT and Hermes Agent. This one repo holds both of Elip's connectors. Pick the one that matches your Elip account: an account of the other kind is refused at sign-in, with a link to the right one.
 
 | Connector | For | Connector URL | Plugin |
 | :--- | :--- | :--- | :--- |
@@ -58,6 +58,14 @@ Or add to `~/.cursor/mcp.json`: `{"mcpServers": {"elip-jobs": {"url": "https://m
 code --add-mcp '{"name":"elip-jobs","type":"http","url":"https://mcp.tryelip.ai/mcp"}'
 ```
 
+#### Hermes Agent
+
+```bash
+hermes mcp add elip-jobs --url https://mcp.tryelip.ai/mcp --auth oauth
+```
+
+This adds the Jobs connector. Complete the browser sign-in, then start a new session or run `/reload mcp`.
+
 #### Claude.ai, Claude Desktop, ChatGPT
 
 Add a custom connector (Settings → Connectors → Add custom connector) with the URL `https://mcp.tryelip.ai/mcp`.
@@ -86,6 +94,14 @@ Or add to `~/.cursor/mcp.json`: `{"mcpServers": {"elip-hiring": {"url": "https:/
 ```bash
 code --add-mcp '{"name":"elip-hiring","type":"http","url":"https://hiring.mcp.tryelip.ai/mcp"}'
 ```
+
+#### Hermes Agent
+
+```bash
+hermes mcp add elip-hiring --url https://hiring.mcp.tryelip.ai/mcp --auth oauth
+```
+
+This adds the Hiring connector. Complete the browser sign-in, then start a new session or run `/reload mcp`.
 
 #### Claude.ai, Claude Desktop, ChatGPT
 
