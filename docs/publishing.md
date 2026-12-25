@@ -5,11 +5,12 @@ Two remote MCP servers (streamable HTTP, OAuth 2.1 with dynamic client registrat
 - **Elip for Jobs**: `https://mcp.tryelip.ai/mcp`, registry name `ai.tryelip/jobs`, file `registry/jobs/server.json`
 - **Elip for Hiring**: `https://hiring.mcp.tryelip.ai/mcp`, registry name `ai.tryelip/hiring`, file `registry/hiring/server.json`
 
-Checked against the live docs on 2026-12-21. Nothing here has been submitted or published.
+Checked against the live docs on 2026-12-21. On 2026-12-25 the MCP Registry listed
+`ai.tryelip/jobs` and `ai.tryelip/hiring` as active. Claude, Cursor, and ChatGPT listings are separate.
 
 Before anything: both URLs must answer an unauthenticated `POST /mcp` with `401` and a
-`WWW-Authenticate: Bearer resource_metadata=...` header. On 2026-12-21 the Jobs URL did;
-`hiring.mcp.tryelip.ai` returned no response at all, so it is not deployed yet. Do not submit Hiring until it is.
+`WWW-Authenticate: Bearer resource_metadata=...` header. On 2026-12-25 both did.
+This only shows the hosts are up: test sign-in and the tools on each before submitting.
 
 ## a. Official MCP Registry
 
@@ -37,7 +38,7 @@ The name `ai.tryelip/...` is reverse-DNS of `tryelip.ai`, so you prove you own t
    `MCP_PRIVATE_KEY="<hex from step 6>" mcp-publisher login dns --domain tryelip.ai`
    (`--private-key-file <file>` also works.) One login covers both `ai.tryelip/jobs` and `ai.tryelip/hiring`.
 8. Publish Jobs: `cd registry/jobs && mcp-publisher publish`
-9. Publish Hiring (after its host is live): `cd registry/hiring && mcp-publisher publish`
+9. Publish Hiring: `cd registry/hiring && mcp-publisher publish`
 10. Verify:
     - `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.tryelip"` lists both names.
     - `curl "https://registry.modelcontextprotocol.io/v0.1/servers/ai.tryelip%2Fjobs/versions/latest"`
@@ -83,6 +84,7 @@ Authentication step: choose OAuth with dynamic client registration (`oauth_dcr`)
   3. `Tailor my resume to the second role and give me the PDF.`
 - Documentation URL: `https://github.com/tryTejasAI/elip-plugin/tree/main/plugins/elip-jobs`
 - Privacy URL: `https://tryelip.ai/privacy`
+- Terms URL: `https://tryelip.ai/terms`
 - Support contact: `<support email>`
 - Company: Elip, `https://tryelip.ai`
 - Reads data and writes data: both.
@@ -106,6 +108,7 @@ Authentication step: choose OAuth with dynamic client registration (`oauth_dcr`)
   3. `Give me the full profile for the second candidate, then draft a follow-up.`
 - Documentation URL: `https://github.com/tryTejasAI/elip-plugin/tree/main/plugins/elip-hiring`
 - Privacy URL: `https://tryelip.ai/privacy`
+- Terms URL: `https://tryelip.ai/terms`
 - Support contact: `<support email>`
 - Company: Elip, `https://tryelip.ai`
 
@@ -150,7 +153,7 @@ Source: https://developers.openai.com/apps-sdk/deploy/submission (apps are now s
 5. **Submit for review**, tick the attestations, then **Publish plugin** after approval.
 6. Text: `displayName` `Elip for Jobs` / `Elip for Hiring`; `shortDescription` ≤30 chars, e.g. `Jobs and resumes with Elip` / `Hiring pipeline with Elip`; long description from section b; up to three `defaultPrompt` starters from the example prompts.
 
-What we may not meet: **a terms of service URL** (only privacy is listed), the **demo video**, the **test cases**, a **reviewer account that skips email/magic-link login** (Elip sign-in may use an emailed code, which OpenAI rules out), and the `/.well-known/openai-apps-challenge` route on both hosts. OpenAI also does not accept static tokens or fixed headers; we use OAuth, which is accepted. Check the OAuth block needs `authorizationUrl`, `tokenUrl` and `client.mode` in `.mcp.json`.
+What we may not meet: the **demo video**, the **test cases**, a **reviewer account that skips email/magic-link login** (Elip sign-in may use an emailed code, which OpenAI rules out), and the `/.well-known/openai-apps-challenge` route on both hosts. Terms are at `https://tryelip.ai/terms`. OpenAI also does not accept static tokens or fixed headers; we use OAuth, which is accepted. Check the OAuth block needs `authorizationUrl`, `tokenUrl` and `client.mode` in `.mcp.json`.
 
 ## d. Directories that pick the servers up from the registry
 

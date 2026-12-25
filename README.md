@@ -123,12 +123,12 @@ The first Elip tool call opens sign-in in your browser. If it does not, run `/mc
 ## Permissions & Safety
 
 - **Acts strictly as you:** OAuth grants only what your signed-in Elip account can already access. Tools are role-gated.
-- **Confirmation on irreversible actions:** destructive or external actions (deleting, sharing links, sending intros, withdrawing) run on dedicated tools with required idempotency keys, so Claude asks before running them.
+- **Confirmation on irreversible actions:** Jobs covers withdraw, delete, and submit. Hiring covers delete, share, chat, and intro send or reset. Those tools need idempotency keys, so Claude asks before running them.
 - **Private media stays private:** raw call recordings, transcripts, playback links, and personal contact fields outside authorized views are never exposed.
 
 ## Links & License
 
-- Website: https://tryelip.ai · Privacy: https://tryelip.ai/privacy
+- Website: https://tryelip.ai · Privacy: https://tryelip.ai/privacy · Terms: https://tryelip.ai/terms
 - Repository: https://github.com/tryTejasAI/elip-plugin
 - How we publish (directories, versions): [docs/publishing.md](./docs/publishing.md)
 - License: [MIT](./LICENSE)
