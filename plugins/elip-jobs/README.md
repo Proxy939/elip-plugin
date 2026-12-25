@@ -33,6 +33,14 @@ Or add to `~/.cursor/mcp.json`: `{"mcpServers": {"elip-jobs": {"url": "https://m
 code --add-mcp '{"name":"elip-jobs","type":"http","url":"https://mcp.tryelip.ai/mcp"}'
 ```
 
+### Hermes Agent
+
+```bash
+hermes mcp add elip-jobs --url https://mcp.tryelip.ai/mcp --auth oauth
+```
+
+This adds the connector. Complete the browser sign-in, then start a new session or run `/reload mcp`.
+
 ### Claude.ai, Claude Desktop, ChatGPT
 
 Add a custom connector (Settings → Connectors → Add custom connector) with the URL `https://mcp.tryelip.ai/mcp`.
