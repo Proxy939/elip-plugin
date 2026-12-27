@@ -21,7 +21,7 @@ Work with [Elip](https://tryelip.ai), your AI recruiter, in the chat you already
 
 ## What happens at once, and what waits
 
-What writes to a candidate waits for your yes, and so does publishing, closing or changing a live role. The rest happens at once: look-ups, drafts, notes, a person's stage, your call hours and days you keep free. A live role's new pay or place also goes at once and shows publicly.
+What writes to a candidate waits for your yes, and so does publishing, closing or changing a live role. The rest happens at once: look-ups, drafts, notes, a person's stage unless it is a pass, your call hours and days you keep free. A live role's new pay or place also goes at once and shows publicly.
 
 Also:
 
