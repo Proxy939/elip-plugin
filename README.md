@@ -76,17 +76,11 @@ Work with [Elip](https://tryelip.ai), your AI recruiter, in the chat you already
 - "Draft an intro to the first one. I want to read it before it goes."
 - "What needs me today?"
 
-**What happens at once, and what waits.** What you ask for is done at once, and the answer says what happened and whom Elip mailed. An intro is written and sent, a next step is set, a person moves to another role, or you get a link to share, with no preview first. To read an email before it goes, ask for it as a draft.
-
-These wait for your yes:
-
-- publishing a role or its changes: you see the post first
-- closing a role or deleting a draft: you are told what ends first
-- sending an email you asked for as a draft
+**What happens at once, and what waits.** What writes to a candidate waits for your yes, and so does publishing, closing or changing a live role. The rest happens at once: look-ups, drafts, notes, a person's stage unless it is a pass, your call hours and days you keep free. A live role's new pay or place also goes at once and shows publicly.
 
 Also:
 
-- **A live role's pay, place or requirements** change right away, and its public page shows a new pay or place.
+- **An intro** is mailed without showing you its words. To read it first, ask for a draft.
 - **Passing on a candidate** sends nothing at first. Elip asks you about a rejection, and sends a short no if you don't answer its reminder.
 - **An offer, or a rejection with its reasons,** goes only on your own yes, given in the app or by email, not through your assistant.
 - **Intros through your assistant** stop for the day once 30 have started (India time). The app and email have no such limit.
